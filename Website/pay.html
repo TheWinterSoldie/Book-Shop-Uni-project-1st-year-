@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <!--Link to external CSS file-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Page heading-->
+    <main class="PaymentPage">
+        <h1>Enter Credit Card Details</h1>
+        <!--Payment form-->
+        <form id="PaymentForm">
+            <!--Credit card number-->
+            <label for="CardNumber">MasterCard Number:</label>
+            <input type="text" id="CardNumber" maxlength="16" required>
+            <!--Expiry month-->
+            <label for="ExpMonth">Expiry Month:</label>
+            <input type="number" id="ExpMonth" min="1" max="12" required>
+            <!--Expiry year-->
+            <label for="ExpYear">Expiry Year:</label>
+            <input type="number" id="ExpYear" min="2026" required>
+            <!--CVV-->
+            <label for="CVV">CVV Code:</label>
+            <input type="text" id="CVV" maxlength="4" required>
+            <!--Continue button-->
+            <button type="submit">Continue</button>
+            <!--Error message or success message-->
+            <p id="message"></p>
+        </form>
+    </main>
+    <script src="js/pay.js"></script>
+</body>
+</html>

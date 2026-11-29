@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <!--Meta tags for responsive design and character encoding-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Success</title>
+    <!--Link to external CSS file-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Main content for the success page-->
+    <main class="SuccessPage">
+        <h1>Payment Successful!</h1>
+        <p>Thank you for your payment.</p>
+        <!--Display the masked card number-->
+        <p id="CardDisplay"></p>
+        <!--Return to the home page-->
+        <a href="index.html" class="Pay">Return Home</a>
+    </main>
+    <script>
+        //Retrieve the last 4 digits of the card from localStorage
+        const lastFour = localStorage.getItem("lastFourDigits");
+        //Display the masked card number
+        document.getElementById("CardDisplay").textContent = `**** **** **** ${lastFour}`;
+    </script>
+</body>
+</html>
